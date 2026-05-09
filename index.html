@@ -1,0 +1,32 @@
+import time
+import sys
+
+def typing_effect(text):
+    for char in text:
+        sys.stdout.write(char)
+        sys.stdout.flush()
+        time.sleep(0.1) # စာလုံးထွက်နှုန်းကို ဒီမှာချိန်လို့ရတယ်
+    print("\n")
+
+def start_program():
+    print("--- System Scanning ---")
+    time.sleep(1)
+    
+    typing_effect("Scanning for target: အောင်မင်းထွန်း...")
+    time.sleep(1)
+    
+    typing_effect("Status Found: ခွေးအောင်မင်းထွန်း 🐶")
+    
+    message = """
+    *******************************
+    * *
+      အကိုအောင်မျိုးထွန်းကို မမသော်တာချိုချစ်တယ်နော် အာဘွားမွမွ😛    *
+    * *
+    *******************************
+    """
+    print(message)
+    
+    typing_effect("System shutting down... Bye Bye အောင်မင်းထွန်း!")
+
+if __name__ == "__main__":
+    start_program()
